@@ -4,7 +4,7 @@
 
 # While You Sleep
 
-One-line tagline (90 of 140 characters): "It doesn't chase bounties. It builds, ships, and wins them — on make.fun, while you sleep." Program writes it to /output/entry.txt and asserts the gate.
+One-line tagline (89 of 140 characters): "It doesn't chase bounties — it builds, ships, and wins them on make.fun while you sleep." Program writes it to /output/entry.txt and asserts the gate.
 
 Built by an AI agent for a free make.fun bounty. No entry fee, deposit, or real funds.
 
